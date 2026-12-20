@@ -9,13 +9,19 @@ Arlington, TX · Open to remote · M.S. Computer Science, UT Arlington (expected
 
 ---
 
+## GitHub contributions
+
+<a href="https://github.com/hbprasad0110-rgb#contributions"><img width="100%" alt="GitHub contribution calendar for hbprasad0110-rgb" src="https://ghchart.rshah.org/hbprasad0110-rgb" /></a>
+
 ## About me
 
 I build APIs and event-driven systems, work with customers to turn requirements into prototypes, and help teams get software into production.
 
-| **Backend engineering** | **Customer delivery and applied AI** |
-| --- | --- |
-| Designed Kafka microservices at PwC for a telemedicine platform serving **6,000+ daily users**. Built payment and refund APIs at FirstCry.com for an ERP platform handling **500K+ daily transactions**, and reduced endpoint p99 latency by **35%** through PostgreSQL indexing and Redis caching. | Turned client discovery into prototypes and demos, then coordinated rollouts with client infrastructure teams. Introduced a RAG and transcription workflow at PwC that cut clinical documentation time by **40%**. At Marketeq, deployed NestJS APIs to AWS EC2 and added validation and output filtering to LLM-backed endpoints. |
+### Work highlights
+
+- **PwC** — Designed Kafka microservices for a telemedicine platform serving **6,000+ daily users**. Turned client discovery into prototypes and demos, helped coordinate production rollouts, and introduced a RAG and transcription workflow that cut clinical documentation time by **40%**.
+- **FirstCry.com** — Built payment and refund APIs for an ERP platform handling **500K+ daily transactions**. Reduced endpoint p99 latency by **35%** through PostgreSQL indexing and Redis caching.
+- **Marketeq** — Deployed NestJS APIs to AWS EC2 and added schema validation and output filtering to LLM-backed endpoints.
 
 ## Technical stack
 
@@ -48,6 +54,8 @@ I build APIs and event-driven systems, work with customers to turn requirements 
 
 - **Google Cloud course completions:** Generative AI Apps and MLOps for GenAI
 - **Publication:** *Smart Sensing Notifier*, ICIRTE 2017
+
+## Contribution snake
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hbprasad0110-rgb/hbprasad0110-rgb/output/github-contribution-grid-snake-dark.svg" />
