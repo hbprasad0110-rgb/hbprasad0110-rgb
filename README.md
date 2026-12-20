@@ -9,10 +9,6 @@ Arlington, TX · Open to remote · M.S. Computer Science, UT Arlington (expected
 
 ---
 
-## GitHub contributions
-
-<a href="https://github.com/hbprasad0110-rgb#contributions"><img width="100%" alt="GitHub contribution calendar for hbprasad0110-rgb" src="https://ghchart.rshah.org/hbprasad0110-rgb" /></a>
-
 ## About me
 
 I build APIs and event-driven systems, work with customers to turn requirements into prototypes, and help teams get software into production.
